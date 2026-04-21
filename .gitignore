@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+models/*.pkl
+data/features/*.pkl
+data/raw/**/*.pdf
+!data/raw/.gitkeep
+reports/*.json

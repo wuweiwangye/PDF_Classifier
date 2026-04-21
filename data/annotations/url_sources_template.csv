@@ -1,0 +1,4 @@
+label,url,filename
+text_pdf,https://arxiv.org/pdf/1706.03762.pdf,attention_is_all_you_need.pdf
+simple_scan,https://example.com/simple_scan_001.pdf,
+complex_scan,https://example.com/complex_scan_001.pdf,

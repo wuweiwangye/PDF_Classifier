@@ -1,0 +1,15 @@
+PyMuPDF==1.26.4
+opencv-python==4.11.0.86
+numpy==2.2.3
+pandas==2.2.3
+scikit-learn==1.6.1
+joblib==1.4.2
+gradio==4.44.1
+arxiv==2.2.0
+requests==2.32.3
+tqdm==4.67.1
+python-dotenv==1.0.1
+huggingface_hub==0.25.2
+pyarrow==20.0.0
+fastapi==0.112.2
+starlette==0.38.6
